@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restauracja</title>
+    <link rel="stylesheet" href="styl2e.css">
+</head>
+<body>
+
+    <!-- NAWIGACJA -->
+    <nav>
+        <img src="logo.png" alt="Logo restauracji" class="logo">
+        <ul>
+            <li><a href="#strona-glowna">Strona Główna</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <!-- STRONA GŁÓWNA -->
+    <section id="strona-glowna">
+        <div class="hero-tekst">
+            <h1>Witamy w naszej restauracji</h1>
+            <p>Smaczne jedzenie w miłej atmosferze</p>
+            <a href="#menu" class="przycisk">Zobacz menu</a>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <h2>Menu</h2>
+        <div class="menu-lista">
+            <div class="danie">
+                <img src="danie-glowne.png" alt="Danie dnia">
+                <h3>Danie dnia</h3>
+                <p>Pyszne danie przygotowane ze świeżych składników</p>
+                <span>35 zł</span>
+            </div>
+            <div class="danie">
+                <img src="zupa.png" alt="Zupa dnia">
+                <h3>Zupa dnia</h3>
+                <p>Domowa zupa gotowana codziennie rano</p>
+                <span>18 zł</span>
+            </div>
+            <div class="danie">
+                <img src="deser.png" alt="Deser">
+                <h3>Deser</h3>
+                <p>Słodki deser na zakończenie posiłku</p>
+                <span>22 zł</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="galeria-siatka">
+            <div class="galeria-img" style="background-position: 0% 0%;"></div>
+            <div class="galeria-img" style="background-position: 25% 30%;"></div>
+            <div class="galeria-img" style="background-position: 50% 50%;"></div>
+            <div class="galeria-img" style="background-position: 75% 20%;"></div>
+            <div class="galeria-img" style="background-position: 100% 70%;"></div>
+            <div class="galeria-img" style="background-position: 40% 90%;"></div>
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt">
+        <h2>Kontakt</h2>
+        <div class="kontakt-wrapper">
+            <div class="kontakt-info">
+                <p>📍 ul. Przykładowa 1, Warszawa</p>
+                <p>📞 +48 123 456 789</p>
+                <p>✉️ kontakt@restauracja.pl</p>
+                <p>🕐 Pon–Pt: 12:00–22:00</p>
+                <p>🕐 Sob–Nd: 11:00–23:00</p>
+            </div>
+            <form class="formularz">
+                <input type="text" placeholder="Twoje imię">
+                <input type="email" placeholder="Twój email">
+                <input type="date">
+                <textarea placeholder="Wiadomość..." rows="4"></textarea>
+                <button type="submit" class="przycisk">Wyślij</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- STOPKA -->
+    <footer>
+        <p>© 2026 Restauracja. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+</body>
+</html>
